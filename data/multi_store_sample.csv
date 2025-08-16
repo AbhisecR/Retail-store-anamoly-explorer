@@ -1,0 +1,13 @@
+Store,Date,Product,Sales
+Store_A,8/1/2025,Product_1,20
+Store_A,8/2/2025,Product_1,25
+Store_A,8/3/2025,Product_1,22
+Store_A,8/1/2025,Product_2,30
+Store_A,8/2/2025,Product_2,35
+Store_A,8/3/2025,Product_2,32
+Store_B,8/1/2025,Product_1,18
+Store_B,8/2/2025,Product_1,20
+Store_B,8/3/2025,Product_1,21
+Store_B,8/1/2025,Product_2,28
+Store_B,8/2/2025,Product_2,30
+Store_B,8/3/2025,Product_2,29
